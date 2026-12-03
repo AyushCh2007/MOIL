@@ -1,0 +1,7 @@
+venv311/
+**/venv311/
+node_modules/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+.env

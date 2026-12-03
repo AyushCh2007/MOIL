@@ -1,0 +1,102 @@
+:root {
+  /* Surface & Background Palette */
+  --ore-black: #1C1A17;
+  --surface: #26221D;
+  --surface-2: #302B24;
+  --surface-3: #3B352D;
+
+  /* Text & Foreground */
+  --paper: #EDE7DD;
+  --paper-dim: #A69C8C;
+  --paper-muted: #736B5E;
+
+  /* Brand & Geotechnical Accents */
+  --rust: #B5652D;
+  --rust-light: #D47B3E;
+  --rust-dim: rgba(181, 101, 45, 0.18);
+  --rust-border: rgba(181, 101, 45, 0.4);
+
+  --seam-teal: #3E6B63;
+  --seam-teal-light: #528E84;
+  --seam-teal-dim: rgba(62, 107, 99, 0.2);
+  --seam-teal-border: rgba(62, 107, 99, 0.45);
+
+  /* Hairline Borders & Dividers */
+  --hairline: rgba(69, 64, 55, 0.45);
+  --hairline-strong: rgba(166, 156, 140, 0.22);
+
+  /* Risk Tier Palette */
+  --risk-low: #5C8A6B;
+  --risk-low-dim: rgba(92, 138, 107, 0.16);
+  --risk-low-border: rgba(92, 138, 107, 0.4);
+
+  --risk-medium: #D9A441;
+  --risk-medium-dim: rgba(217, 164, 65, 0.16);
+  --risk-medium-border: rgba(217, 164, 65, 0.4);
+
+  --risk-high: #C97A3D;
+  --risk-high-dim: rgba(201, 122, 61, 0.16);
+  --risk-high-border: rgba(201, 122, 61, 0.4);
+
+  --risk-critical: #A83C32;
+  --risk-critical-dim: rgba(168, 60, 50, 0.18);
+  --risk-critical-border: rgba(168, 60, 50, 0.45);
+
+  /* Status Colors */
+  --status-approved: #5C8A6B;
+  --status-pending: #D9A441;
+  --status-rejected: #A83C32;
+
+  /* Typography */
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  /* Radius & Shadows */
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 8px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.65);
+}
+
+/* Base resets & typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--ore-black);
+  color: var(--paper);
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ore-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-3);
+  border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--paper-muted);
+}

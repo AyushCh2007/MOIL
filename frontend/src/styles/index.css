@@ -1,0 +1,300 @@
+@import './tokens.css';
+
+/* Utility layout & surface helpers */
+.bg-ore-black { background-color: var(--ore-black); }
+.bg-surface { background-color: var(--surface); }
+.bg-surface-2 { background-color: var(--surface-2); }
+.bg-surface-3 { background-color: var(--surface-3); }
+
+.text-paper { color: var(--paper); }
+.text-paper-dim { color: var(--paper-dim); }
+.text-paper-muted { color: var(--paper-muted); }
+.text-rust { color: var(--rust); }
+.text-seam-teal { color: var(--seam-teal); }
+
+.border-hairline { border-color: var(--hairline); }
+.border-hairline-strong { border-color: var(--hairline-strong); }
+
+/* Control Room Panel Card */
+.control-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.control-panel:hover {
+  border-color: var(--hairline-strong);
+}
+
+.control-panel-header {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(0, 0, 0, 0.15);
+}
+
+.control-panel-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--paper-dim);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.control-panel-body {
+  padding: 16px;
+}
+
+/* Industrial Controls & Inputs */
+.input-field {
+  background-color: var(--surface-2);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-sm);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  padding: 8px 12px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.input-field:focus {
+  border-color: var(--rust);
+  background-color: var(--surface-3);
+}
+
+.input-field:disabled, .input-field.locked {
+  background-color: rgba(38, 34, 29, 0.6);
+  border-color: var(--hairline);
+  color: var(--paper-muted);
+  cursor: not-allowed;
+}
+
+.select-field {
+  background-color: var(--surface-2);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-sm);
+  color: var(--paper);
+  font-size: 0.85rem;
+  padding: 8px 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+.select-field:focus {
+  border-color: var(--rust);
+}
+
+/* Industrial Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 14px;
+  font-size: 0.825rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: var(--rust);
+  color: var(--paper);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--rust-light);
+}
+
+.btn-secondary {
+  background-color: var(--surface-2);
+  color: var(--paper);
+  border-color: var(--hairline-strong);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--surface-3);
+  border-color: var(--paper-dim);
+}
+
+.btn-teal {
+  background-color: var(--seam-teal);
+  color: var(--paper);
+}
+
+.btn-teal:hover:not(:disabled) {
+  background-color: var(--seam-teal-light);
+}
+
+.btn-danger {
+  background-color: var(--risk-critical-dim);
+  color: var(--risk-critical);
+  border-color: var(--risk-critical-border);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: var(--risk-critical);
+  color: var(--paper);
+}
+
+.btn-success {
+  background-color: var(--risk-low-dim);
+  color: var(--risk-low);
+  border-color: var(--risk-low-border);
+}
+
+.btn-success:hover:not(:disabled) {
+  background-color: var(--risk-low);
+  color: var(--paper);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Control Room Tables */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.825rem;
+}
+
+.data-table th {
+  background-color: var(--surface-2);
+  color: var(--paper-dim);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--paper);
+}
+
+.data-table tr:hover td {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+}
+
+.badge-low {
+  background-color: var(--risk-low-dim);
+  color: var(--risk-low);
+  border: 1px solid var(--risk-low-border);
+}
+
+.badge-medium {
+  background-color: var(--risk-medium-dim);
+  color: var(--risk-medium);
+  border: 1px solid var(--risk-medium-border);
+}
+
+.badge-high {
+  background-color: var(--risk-high-dim);
+  color: var(--risk-high);
+  border: 1px solid var(--risk-high-border);
+}
+
+.badge-critical {
+  background-color: var(--risk-critical-dim);
+  color: var(--risk-critical);
+  border: 1px solid var(--risk-critical-border);
+}
+
+.badge-neutral {
+  background-color: var(--surface-2);
+  color: var(--paper-dim);
+  border: 1px solid var(--hairline);
+}
+
+.badge-teal {
+  background-color: var(--seam-teal-dim);
+  color: var(--seam-teal-light);
+  border: 1px solid var(--seam-teal-border);
+}
+
+.badge-rust {
+  background-color: var(--rust-dim);
+  color: var(--rust-light);
+  border: 1px solid var(--rust-border);
+}
+
+/* Animations */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Grid layout utilities */
+.grid-stack {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-sidebar-layout {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: 100vh;
+  }
+  .grid-inspection-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 16px;
+  }
+}

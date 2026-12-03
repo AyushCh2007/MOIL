@@ -1,0 +1,54 @@
+# SIH26009 Backend Dependencies — Phase 0 scaffold
+# Will be expanded in Phase 1-7 as modules are implemented
+
+# Core FastAPI stack
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+geoalchemy2==0.14.3
+alembic==1.13.1
+
+# Caching
+redis==5.0.1
+
+# Authentication (for Phase 5)
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# ML stack (for Phase 2-4)
+scikit-learn==1.4.0
+xgboost==2.0.3
+shap==0.44.1
+numpy==1.26.3
+pandas==2.1.4
+
+# Geospatial (for Phase 1)
+geopandas==0.14.2
+shapely==2.0.2
+pyproj==3.6.1
+rasterio==1.3.9
+rioxarray==0.15.0
+xarray==2024.1.0
+
+# Satellite data ingestion (for Phase 1)
+earthengine-api==0.1.384
+
+# Optimization (for Phase 4)
+ortools==9.8.3296
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0
+
+# Development
+black==23.12.1
+isort==5.13.2
+flake8==7.0.0
